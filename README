@@ -1,0 +1,17 @@
+==============================================
+Kernel_MSM72XX.tar.gz : kernel source
+donut_delta.tar.gz : samsung delta source
+Tools.tar.gz : Tools to make kernel with ramdisk
+==============================================
+
+How to build
+< Platform >
+1. Get android open source.
+    : version info - Android Dount 1.6
+    ( Download site : http://source.android.com )
+
+2. Overwrite modules that you want to build.
+
+==============================================
+How to kernel build : ./build_kernel_with_ramdisk.sh
+==============================================
