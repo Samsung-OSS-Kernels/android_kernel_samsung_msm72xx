@@ -1,0 +1,10 @@
+obj-y += board-behold2-init.o
+obj-y += board-behold2-headset.o
+obj-y += board-behold2-battery.o
+obj-y += board-behold2-keypad.o
+obj-y += board-behold2-mmc.o
+obj-y += board-behold2-panel.o
+obj-y += board-behold2-param.o
+obj-y += max17040_i2c.o
+obj-y += board-behold2-rfkill.o board-behold2-bluesleep.o fsa9480_i2c.o
+obj-y += devices-behold2.o
